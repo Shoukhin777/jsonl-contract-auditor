@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "jsonl-contract-auditor",
+  "title": "JSONL Contract Auditor",
+  "summary": "Validate JSON Lines records against strict top-level field types and produce bounded diagnostics without revealing values.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py contract.json records.jsonl",
+    "inputs": "JSON field-type contract and JSONL record file",
+    "outputs": "Validation counts and bounded line-number/reason diagnostics",
+    "documentation": "README.md",
+    "limitations": "Not full JSON Schema or nested schema validation; no record modification."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "data-quality",
+    "data-validation",
+    "jsonl",
+    "observability",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#DataQuality",
+    "#DataValidation",
+    "#Jsonl",
+    "#Observability",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Validate JSON Lines records against strict top-level field types and produce bounded diagnostics without revealing values. Inputs: JSON field-type contract and JSONL record file. Outputs: Validation counts and bounded line-number/reason diagnostics. Limits: Not full JSON Schema or nested schema validation; no record modification.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

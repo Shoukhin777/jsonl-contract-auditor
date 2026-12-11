@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Validate JSON Lines records against strict top-level field types and produce bounded diagnostics without revealing values.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | JSON field-type contract and JSONL record file |
+| Output | Validation counts and bounded line-number/reason diagnostics |
+| Limits | Not full JSON Schema or nested schema validation; no record modification. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py contract.json records.jsonl
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#DataQuality #DataValidation #Jsonl #Observability #Python #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Stream JSON Lines records through a strict field-type contract and report bounded, value-free diagnostic counts.
 
 ## Usage (Python 3.10+)

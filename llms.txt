@@ -1,0 +1,28 @@
+# JSONL Contract Auditor
+
+> Validate JSON Lines records against strict top-level field types and produce bounded diagnostics without revealing values.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: JSON field-type contract and JSONL record file
+- Outputs: Validation counts and bounded line-number/reason diagnostics
+- Example: `python tool.py contract.json records.jsonl`
+- Limitations: Not full JSON Schema or nested schema validation; no record modification.
+- Topics: data-quality, data-validation, jsonl, observability, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
